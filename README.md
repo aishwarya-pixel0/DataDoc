@@ -1,10 +1,8 @@
 # DataDoctor — Intelligent Dataset Quality Analysis and Preprocessing Platform
 
-**Tagline:** *Diagnose. Clean. Transform. Learn.*
 
 DataDoctor is a full-stack data quality diagnostics, interactive preprocessing, reproducible Python code generation, and leakage-safe machine learning experimentation platform built with **React + TypeScript + Plotly.js** and **FastAPI + Pandas + Scikit-learn + Imbalanced-learn**.
 
-It runs **100% locally** using deterministic statistical and machine learning algorithms—with zero paid APIs or external LLM dependencies.
 
 ---
 
